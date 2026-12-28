@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3648px" height="5195px" viewBox="0 0 3648 5195">
+  <defs>
+    <pattern id="grid" patternUnits="userSpaceOnUse" x="12.168" y="31.024" width="117.736" height="119.025">
+      <path d="M58.868 0V119.025M0 59.512H117.736" fill="none" stroke="#D2D2D2" stroke-width="2.5" stroke-dasharray="3.0 2.0"/>
+    </pattern>
+    <filter id="goldShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+  <rect width="3648" height="5195" fill="#D3D3D3"/>
+  <rect x="3520" width="128" height="5195" fill="#A2A2A2"/>
+  <rect width="3648" height="8" fill="#FFFFFF"/>
+  <rect y="84" width="3648" height="82" fill="#D3D3D3"/>
+  <polygon points="0,164.1 3549.7,143.4 3584.9,5195 0,5195" fill="#FEFEFE"/>
+  <polygon points="0,164.1 3549.7,143.4 3584.9,5195 0,5195" fill="url(#grid)"/>
+  <rect x="0" y="140" width="110" height="5055" fill="#000000" opacity="0.05"/>
+  <rect x="0" y="5140" width="3648" height="55" fill="#000000" opacity="0.05"/>
+  <circle cx="300" cy="582" r="34" fill="#000000"/>
+  <circle cx="300" cy="939" r="34" fill="#C0C0C0"/>
+  <circle cx="300" cy="1293" r="34" fill="#C0C0C0"/>
+  <circle cx="300" cy="1647" r="34" fill="#C0C0C0"/>
+  <circle cx="300" cy="2025" r="34" fill="#008000"/>
+  <g opacity="0.9" filter="url(#goldShadow)">
+    <path d="M293 2340.5H307V2367.5H334V2381.5H307V2408.5H293V2381.5H266V2367.5H293Z" fill="#FFD700"/>
+  </g>
+  <path d="M293 2340.5H307V2367.5H334V2381.5H307V2408.5H293V2381.5H266V2367.5H293Z" fill="#FFFFFF"/>
+  <circle cx="300" cy="2726" r="34" fill="#FF0000"/>
+  <g fill="#2F3B8F" font-family="Linux Biolinum" font-style="normal" font-weight="400" font-size="200">
+    <text x="433" y="651">Fnbsrd</text>
+    <text x="433" y="981">Vängä</text>
+    <text x="433" y="1342">koroljow</text>
+    <text x="433" y="1712">MAGNUS</text>
+    <text x="433" y="2090">Maia</text>
+    <text x="433" y="2443.5">Köväläs</text>
+    <text x="433" y="2795">Kömbüsö</text>
+  </g>
+</svg>
